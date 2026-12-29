@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Lubasi Sitakamali — Software Developer and Innovator">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#04060B"/>
+      <stop offset="55%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#0B1326"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="85%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#2F7BFF" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#2F7BFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E6EBF5"/>
+      <stop offset="60%" stop-color="#6EA8FF"/>
+      <stop offset="100%" stop-color="#58C4FF"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="rgba(110,168,255,0.07)" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="260" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="260" rx="16" fill="url(#grid)"/>
+  <rect width="1200" height="260" rx="16" fill="url(#glow)"/>
+  <rect x="1" y="1" width="1198" height="258" rx="15" fill="none" stroke="rgba(148,163,184,0.18)"/>
+
+  <!-- Monogram mark -->
+  <rect x="56" y="54" width="52" height="52" rx="12" fill="rgba(47,123,255,0.14)" stroke="rgba(110,168,255,0.5)"/>
+  <text x="82" y="88" text-anchor="middle" fill="#6EA8FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="700">LS</text>
+
+  <!-- Discipline tag -->
+  <text x="126" y="76" fill="#6EA8FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="2.2">COMPUTER SCIENCE  ·  SOFTWARE ENGINEERING</text>
+  <text x="126" y="100" fill="#8B95A9" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15">Zambia  ·  github.com/Hanzo-Hasashi</text>
+
+  <!-- Name & title -->
+  <text x="56" y="164" fill="#E6EBF5" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="44" font-weight="700" letter-spacing="-1">Lubasi Sitakamali</text>
+  <text x="56" y="204" fill="url(#accent)" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" font-weight="600">Software Developer &amp; Innovator</text>
+
+  <!-- Right-side subtle signal accent -->
+  <line x1="56" y1="228" x2="1144" y2="228" stroke="rgba(148,163,184,0.14)"/>
+  <circle cx="1116" cy="78" r="32" fill="none" stroke="rgba(110,168,255,0.28)" stroke-dasharray="5 6"/>
+  <circle cx="1116" cy="78" r="18" fill="none" stroke="rgba(88,196,255,0.45)"/>
+  <circle cx="1116" cy="78" r="4" fill="#58C4FF"/>
+</svg>
